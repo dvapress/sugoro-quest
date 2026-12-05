@@ -160,4 +160,6 @@ sugoro-quest/
 
 ## License
 
-This project is a fan-made 3D remake tribute to *Sugoro Quest: Dice no Senshitachi* (Technos Japan, 1991) created for educational and nostalgic enjoyment.
+This project is released under a **Non-Commercial Software License** — see the [LICENSE](LICENSE) file for full terms. You are free to play, study, modify, and share this project for personal and educational purposes, while commercial use and monetization are prohibited.
+
+*Fan Tribute Notice: This project is an independent, non-commercial 3D remake inspired by Sugoro Quest: Dice no Senshitachi (1991). All original trademarks belong to their respective owners.*
